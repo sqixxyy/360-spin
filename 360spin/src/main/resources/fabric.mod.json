@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "360spin",
+  "version": "${version}",
+  "name": "360Spin",
+  "description": "A keybind that briefly applies a full 360-degree yaw rotation, then restores your original view direction.",
+  "authors": ["ChatGPT"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.spin360.SpinClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
